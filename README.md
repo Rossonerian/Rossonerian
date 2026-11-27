@@ -1,18 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=C5FF4A&background=06060600&center=true&vCenter=true&width=600&height=50&lines=%3E+whoami+%3A%3A+Hardhik+Bhatia+(Rossonerian);%3E+role+%3A%3A+Systems%2C+AI+Agents+%26+Mobile+Builder;%3E+loc+%3A%3A+Bengaluru%2C+IN+%2F%2F+status%3A+ONLINE" alt="Hardhik Bhatia — Systems, AI Agents & Mobile Builder" width="600" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rossonerian/Rossonerian/gitascii/profiles/default/dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rossonerian/Rossonerian/gitascii/profiles/default/light.svg" />
+    <img alt="Hardhik Bhatia (Rossonerian) — GitAscii Terminal Profile" src="https://raw.githubusercontent.com/Rossonerian/Rossonerian/gitascii/profiles/default/dark.svg" width="100%" />
+  </picture>
 </p>
-
-```text
-┌─[ HARDHIK // ROSSONERIAN ]───────────────[ ONLINE ]──┐
-│ // SYS.SPEC :: SIGNAL-LIME TERMINAL                  │
-├──────────────────────────────────────────────────────┤
-│ NAME ......... Hardhik Bhatia (Rossonerian)          │
-│ ROLE ......... Systems, AI Agents & Mobile Builder   │
-│ FOCUS ........ Agentic Loops · Backends · Tooling    │
-│ STACK ........ C · Python · FastAPI · Flutter · Expo │
-│ BASE ......... Bengaluru, IN (UTC+05:30)             │
-└──────────────────────────────────────────────────────┘
-```
 
 ---
 
