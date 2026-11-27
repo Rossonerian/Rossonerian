@@ -23,12 +23,12 @@
       "widgetId": "asciiprofile-portrait",
       "name": "Asciiprofile-portrait Widget",
       "position": {
-        "x": 48,
-        "y": 40
+        "x": 24,
+        "y": 24
       },
       "size": {
-        "width": 288,
-        "height": 312
+        "width": 296,
+        "height": 320
       },
       "locked": false,
       "visible": true,
@@ -38,7 +38,7 @@
         "cols": 100,
         "rows": 50,
         "customCharset": " .`:-=+*cs#%@",
-        "customTitle": "Rossonerian@github: ~$ ./portrait.sh",
+        "customTitle": "Rossonerian@gh: ~$ ./id.sh",
         "customWhoami": "Hardhik",
         "staticMode": false,
         "rowDur": 0.11,
@@ -102,12 +102,12 @@
       "widgetId": "asciiprofile-info",
       "name": "Asciiprofile-info Widget",
       "position": {
-        "x": 344,
-        "y": 40
+        "x": 336,
+        "y": 24
       },
       "size": {
-        "width": 432,
-        "height": 312
+        "width": 440,
+        "height": 320
       },
       "locked": false,
       "visible": true,
@@ -135,13 +135,143 @@
         "customBullet2": "Shipping office_mode in Rust for AI coding agents",
         "staticMode": false
       }
+    },
+    {
+      "instanceId": "widget_rossonerian_transmission",
+      "widgetId": "surveillance-transmission",
+      "name": "Surveillance-transmission Widget",
+      "position": {
+        "x": 24,
+        "y": 360
+      },
+      "size": {
+        "width": 752,
+        "height": 126
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "config": {
+        "customTitle": "FLAGSHIP_BUILDS",
+        "customSubtitle": "SYSTEMS · AGENTS · EVALS · MOBILE",
+        "quoteText": "Karmi (Ruud-en-Blauw) · Parakh (LLM Eval) · Mente (SIH Caregiver App) · office_mode (Rust Pixel Agent Office)",
+        "accentColor": "#c5ff4a",
+        "secondaryColor": "#8b949e",
+        "ledColor": "#c5ff4a"
+      }
+    },
+    {
+      "instanceId": "widget_rossonerian_terminal",
+      "widgetId": "godprofile-terminal",
+      "name": "Godprofile-terminal Widget",
+      "position": {
+        "x": 24,
+        "y": 502
+      },
+      "size": {
+        "width": 752,
+        "height": 489
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "config": {
+        "accentColor": "#c5ff4a",
+        "secondaryColor": "#8b949e"
+      }
+    },
+    {
+      "instanceId": "widget_rossonerian_marquee",
+      "widgetId": "godprofile-marquee",
+      "name": "Godprofile-marquee Widget",
+      "position": {
+        "x": 24,
+        "y": 1007
+      },
+      "size": {
+        "width": 752,
+        "height": 57
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5,
+      "config": {
+        "marqueeLangs": [
+          "C",
+          "Python",
+          "FastAPI",
+          "React Native",
+          "Expo",
+          "Flutter",
+          "Docker",
+          "Linux",
+          "Anthropic",
+          "LangChain",
+          "MCP",
+          "GitHub Actions"
+        ],
+        "accentColor": "#c5ff4a",
+        "textColor": "#e6edf3"
+      }
+    },
+    {
+      "instanceId": "widget_rossonerian_heatmap",
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 24,
+        "y": 1080
+      },
+      "size": {
+        "width": 752,
+        "height": 248
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "config": {
+        "accentColor": "#c5ff4a",
+        "backgroundColor": "#0d1117",
+        "borderColor": "#30363d",
+        "palette": [
+          "#161b22",
+          "#1e2e0a",
+          "#3b5c10",
+          "#659e19",
+          "#96db2e",
+          "#c5ff4a"
+        ],
+        "staticMode": false
+      }
+    },
+    {
+      "instanceId": "widget_rossonerian_footer",
+      "widgetId": "footer",
+      "name": "Footer Widget",
+      "position": {
+        "x": 24,
+        "y": 1344
+      },
+      "size": {
+        "width": 752,
+        "height": 36
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7,
+      "config": {
+        "accentColor": "#c5ff4a",
+        "transparentBackground": true,
+        "hideBorder": true,
+        "hideDecorations": true
+      }
     }
   ],
   "metadata": {
     "createdAt": "2026-11-27T00:00:00.000Z",
-    "updatedAt": "2026-11-27T00:00:00.000Z",
+    "updatedAt": "2026-11-27T17:30:00.000Z",
     "schemaVersion": 1,
     "generatedBy": "manual",
-    "revision": "1"
+    "revision": "2"
   }
 }
