@@ -1,5 +1,5 @@
 
-<svg width="800" height="1396" viewBox="0 0 800 1396" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="1115" viewBox="0 0 800 1115" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="" width="800" height="1396" fill="#0d1117" rx="0" />
+  <rect class="" width="800" height="1115" fill="#0d1117" rx="0" />
 
   
     <g transform="translate(24, 24)" id="widget-widget_rossonerian_portrait">
@@ -314,178 +314,116 @@
     </g>
   
 
-    <g transform="translate(24, 502)" id="widget-widget_rossonerian_terminal">
+    <g transform="translate(24, 502)" id="widget-widget_rossonerian_bento">
 
       
       
       
       
       
-    <svg xmlns="http://www.w3.org/2000/svg" width="752" height="489" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <style>
-          @keyframes reveal { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: translateY(0); } }
-          @keyframes blink { 50% { opacity: 0; } }
-          .ln-widget_rossonerian_terminal { animation: reveal .3s ease-out forwards; opacity: 0; }
-          .cur-widget_rossonerian_terminal { animation: blink 1.1s steps(1) infinite; }
-        </style>
-      </defs>
+      <svg xmlns="http://www.w3.org/2000/svg" width="752" height="208" viewBox="0 0 1200 330" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <style>
+            .display { font-family: "Arial Narrow", "Avenir Next Condensed", Impact, sans-serif; }
+            .body { font-family: "Avenir Next", Avenir, Helvetica, sans-serif; }
+            .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+            @keyframes signal {
+              to { stroke-dashoffset: -120; }
+            }
+            .signal { stroke-dasharray: 4 8; animation: signal 7s linear infinite; }
+          </style>
+          <pattern id="perf-widget_rossonerian_bento" width="18" height="18" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.15" fill="#30494C" opacity=".5"/>
+          </pattern>
+          <linearGradient id="boardGrad-widget_rossonerian_bento" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#101619"/>
+            <stop offset="100%" stop-color="#101619"/>
+          </linearGradient>
+          <filter id="module-shadow-widget_rossonerian_bento" x="-20%" y="-20%" width="140%" height="150%">
+            <feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#000000" flood-opacity=".34"/>
+          </filter>
+        </defs>
 
-      <rect width="800" height="520" fill="#0B0F0C"/>
-      <rect x="14" y="14" width="772" height="492" rx="10" fill="#101511" stroke="#2A342B" stroke-width="1.2"/>
+        <rect width="1200" height="330" fill="#080B0D"/>
+        <rect x="10" y="10" width="1180" height="310" rx="12" fill="url(#boardGrad-widget_rossonerian_bento)" stroke="#30494C"/>
+        <rect x="10" y="10" width="1180" height="310" rx="12" fill="url(#perf-widget_rossonerian_bento)"/>
 
-      <!-- Chrome Bar -->
-      <path d="M14 48V24 a10 10 0 0 1 10-10 h752 a10 10 0 0 1 10 10 v24 Z" fill="#1A211B"/>
-      <path d="M14 48 h772" stroke="#2A342B" stroke-width="1"/>
+        <!-- Sidebar Module Panel -->
+        <g>
+          <path d="M24 27H154L172 45V303H24Z" fill="#182125" stroke="#30494C"/>
+          <text x="51" y="61" class="mono" font-size="8" letter-spacing="2" fill="#c5ff4a">SIGNAL MAP</text>
+          <text x="51" y="104" class="display" font-size="39" font-weight="900" fill="#EEF6F4">04</text>
+          <text x="51" y="123" class="mono" font-size="7" letter-spacing="1.4" fill="#8BA19F">MODULES ONLINE</text>
+          <path d="M51 148H144" stroke="#30494C"/>
 
-      <!-- Control Circles -->
-      <circle cx="38" cy="31" r="5.5" fill="#FF5F57"/>
-      <circle cx="57" cy="31" r="5.5" fill="#FEBC2E"/>
-      <circle cx="76" cy="31" r="5.5" fill="#28C840"/>
+          <circle cx="58" cy="179" r="4" fill="#c5ff4a"/>
+          <text x="73" y="182" class="mono" font-size="7" letter-spacing="1.3" fill="#8BA19F">PRIMARY</text>
 
-      <text x="400" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing=".5" fill="#8CA08E">Rossonerian@github: ~/projects</text>
+          <circle cx="58" cy="207" r="4" fill="#8b949e"/>
+          <text x="73" y="210" class="mono" font-size="7" letter-spacing="1.3" fill="#8BA19F">SECONDARY</text>
 
-      <!-- Terminal Body -->
-      <g>
+          <path d="M51 237H144" stroke="#30494C"/>
+          <text x="51" y="263" class="mono" font-size="7" letter-spacing="1.2" fill="#EEF6F4">BUS / 01</text>
+          <text x="51" y="283" class="mono" font-size="7" letter-spacing="1.2" fill="#8BA19F">STATUS / LIVE</text>
+        </g>
+
+        <!-- Connections Network -->
+        <path d="M302 72L520 72L738 72L956 72L326 159L544 159L762 159L980 159" fill="none" stroke="#30494C" stroke-width="5"/>
+        <path class="signal" d="M302 72L520 72L738 72L956 72L326 159L544 159L762 159L980 159" fill="none" stroke="#c5ff4a" stroke-width="2"/>
+
+        <circle cx="302" cy="72" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="520" cy="72" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="738" cy="72" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="956" cy="72" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="326" cy="159" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="544" cy="159" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="762" cy="159" r="8" fill="#101619" stroke="#c5ff4a"/>
+        <circle cx="980" cy="159" r="8" fill="#101619" stroke="#c5ff4a"/>
+
+        <!-- Rendered Ingot Modules -->
         
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 0ms">
-        <text x="46" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#c5ff4a" font-weight="700">$ </tspan><tspan fill="#D7E4D9">whoami</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 45ms">
-        <text x="46" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#D7E4D9" font-weight="700">Hardhik bhatia</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 90ms">
-        <text x="46" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#c5ff4a" font-weight="700">$ </tspan><tspan fill="#D7E4D9">tree projects/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 135ms">
-        <text x="46" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#8b949e" font-weight="700">projects/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 180ms">
-        <text x="46" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">Rossonerian/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 225ms">
-        <text x="46" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Code</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 270ms">
-        <text x="46" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">office_mode/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 315ms">
-        <text x="46" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Rust</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 360ms">
-        <text x="46" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">DICE/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 405ms">
-        <text x="46" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">TypeScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 450ms">
-        <text x="46" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">AADHA_PS/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 495ms">
-        <text x="46" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">TypeScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 540ms">
-        <text x="46" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">Pearl/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 585ms">
-        <text x="46" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Swift</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 630ms">
-        <text x="46" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">BET_Catcher/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 675ms">
-        <text x="46" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">TypeScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 720ms">
-        <text x="46" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">hydropulse/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 765ms">
-        <text x="46" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">JavaScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 810ms">
-        <text x="46" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">GlassMail/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 855ms">
-        <text x="46" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Dart</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 900ms">
-        <text x="46" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">MATRAI/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 945ms">
-        <text x="46" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">HTML</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 990ms">
-        <text x="46" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">└── </tspan><tspan fill="#8b949e" font-weight="700">Calcify/</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 1035ms">
-        <text x="46" y="486" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">    └── </tspan><tspan fill="#c5ff4a" font-weight="700">C</tspan><tspan fill="#8CA08E"> · ★ 1</tspan></text>
-      </g>
-    
-
-      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 1080ms">
-        <text x="46" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#8CA08E">10 directories, 10 projects</tspan></text>
-      </g>
-    
+          <g class="boot" style="animation-delay: 0ms" filter="url(#module-shadow-widget_rossonerian_bento)">
+            <path d="M210 43 H376 L394 61 V105 H210 Z" fill="#182125" stroke="#30494C"/>
+            <rect x="210" y="43" width="5" height="62" fill="#c5ff4a"/>
+            <text x="228" y="65" class="mono" font-size="7" letter-spacing="1.4" fill="#c5ff4a">01 / RUST</text>
+            <text x="228" y="88" class="body" font-size="11" font-weight="800" fill="#EEF6F4">office_mode</text>
+            <circle cx="375" cy="86" r="3" fill="#c5ff4a"/>
+          </g>
         
-    <g class="cur-widget_rossonerian_terminal">
-      <text x="46" y="522" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c5ff4a" font-weight="700">$</text>
-      <rect x="61" y="512" width="7" height="13" fill="#c5ff4a"/>
-    </g>
-  
-      </g>
-    </svg>
-  
+          <g class="boot" style="animation-delay: 45ms" filter="url(#module-shadow-widget_rossonerian_bento)">
+            <path d="M428 43 H594 L612 61 V105 H428 Z" fill="#182125" stroke="#30494C"/>
+            <rect x="428" y="43" width="5" height="62" fill="#8b949e"/>
+            <text x="446" y="65" class="mono" font-size="7" letter-spacing="1.4" fill="#8b949e">02 / DART</text>
+            <text x="446" y="88" class="body" font-size="11" font-weight="800" fill="#EEF6F4">GlassMail</text>
+            <circle cx="593" cy="86" r="3" fill="#8b949e"/>
+          </g>
+        
+          <g class="boot" style="animation-delay: 90ms" filter="url(#module-shadow-widget_rossonerian_bento)">
+            <path d="M646 43 H812 L830 61 V105 H646 Z" fill="#182125" stroke="#30494C"/>
+            <rect x="646" y="43" width="5" height="62" fill="#c5ff4a"/>
+            <text x="664" y="65" class="mono" font-size="7" letter-spacing="1.4" fill="#c5ff4a">03 / SWIFT</text>
+            <text x="664" y="88" class="body" font-size="11" font-weight="800" fill="#EEF6F4">Pearl</text>
+            <circle cx="811" cy="86" r="3" fill="#c5ff4a"/>
+          </g>
+        
+          <g class="boot" style="animation-delay: 135ms" filter="url(#module-shadow-widget_rossonerian_bento)">
+            <path d="M864 43 H1030 L1048 61 V105 H864 Z" fill="#182125" stroke="#30494C"/>
+            <rect x="864" y="43" width="5" height="62" fill="#8b949e"/>
+            <text x="882" y="65" class="mono" font-size="7" letter-spacing="1.4" fill="#8b949e">04 / TYPESCRIPT</text>
+            <text x="882" y="88" class="body" font-size="11" font-weight="800" fill="#EEF6F4">AADHA_PS</text>
+            <circle cx="1029" cy="86" r="3" fill="#8b949e"/>
+          </g>
+        
+
+        <!-- Bottom stamp info -->
+        <text x="1163" y="302" text-anchor="end" class="mono" font-size="7" letter-spacing="1.6" fill="#8BA19F">ROSSONERIAN // REPOS // CONNECTED WORKBENCH</text>
+      </svg>
+    
   
     </g>
   
 
-    <g transform="translate(24, 1007)" id="widget-widget_rossonerian_marquee">
+    <g transform="translate(24, 726)" id="widget-widget_rossonerian_marquee">
 
       
       
@@ -620,7 +558,7 @@
     </g>
   
 
-    <g transform="translate(24, 1080)" id="widget-widget_rossonerian_heatmap">
+    <g transform="translate(24, 799)" id="widget-widget_rossonerian_heatmap">
 
       
       
@@ -1020,7 +958,7 @@
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.026s" x="719.7272727272727" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-11-24: 18 contributions</title></rect>
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.071s" x="719.7272727272727" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-25: 6 contributions</title></rect>
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.116s" x="719.7272727272727" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-26: 3 contributions</title></rect>
-<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.161s" x="719.7272727272727" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-27: 14 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.161s" x="719.7272727272727" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-27: 15 contributions</title></rect>
 <text x="615.5227272727273" y="154.1" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="621.5227272727273" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#161b22"/>
 <rect x="634.3636363636364" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#1e2e0a"/>
@@ -1030,7 +968,7 @@
 <rect x="685.7272727272729" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#c5ff4a"/>
 <text x="730" y="154.1" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="170.1590909090909" x2="752" y2="170.1590909090909" stroke="#30363d" stroke-opacity="0.25"/>
-<text x="22" y="194.1590909090909" font-size="13" fill="#39d353"><tspan font-weight="700">1,253</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="22" y="194.1590909090909" font-size="13" fill="#39d353"><tspan font-weight="700">1,254</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
 <text x="730" y="194.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">Nov 23, 2025 &#8594; Nov 27, 2026</text>
 <text x="22" y="218.1590909090909" font-size="13" fill="#7d8590">current streak <tspan fill="#c5ff4a" font-weight="700">4 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#c5ff4a" font-weight="700">9 days</tspan></text>
 <text x="730" y="218.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">89</tspan> on Nov 21, 2026</text>
@@ -1039,7 +977,7 @@
     </g>
   
 
-    <g transform="translate(24, 1344)" id="widget-widget_rossonerian_footer">
+    <g transform="translate(24, 1063)" id="widget-widget_rossonerian_footer">
 
       
       
