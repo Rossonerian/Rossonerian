@@ -23,12 +23,11 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Pac-Man contribution graph SVGs
+      - name: Generate Snake contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: pacman
-          player_style: opportunistic
+          games: snake
           hide_month_labels: "false"
 
       - name: Publish SVGs to output branch

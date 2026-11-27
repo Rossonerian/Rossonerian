@@ -1,17 +1,22 @@
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=1000&color=FACC15&background=0D111700&center=true&vCenter=true&width=600&height=60&lines=INSERT+COIN+%3E+HARDIK%3BPLAYER+1%3A+SYSTEMS+%2B+AI+BUILDER%3BAGENTS+%7C+BACKENDS+%7C+MOBILE"
-    alt="INSERT COIN > HARDIK | PLAYER 1: SYSTEMS + AI BUILDER | AGENTS | BACKENDS | MOBILE"
-    width="600"
-    height="60"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=C5FF4A&background=06060600&center=true&vCenter=true&width=600&height=50&lines=%3E+whoami+%3A%3A+Hardhik+Bhatia+(Rossonerian);%3E+role+%3A%3A+Systems%2C+AI+Agents+%26+Mobile+Builder;%3E+loc+%3A%3A+Bengaluru%2C+IN+%2F%2F+status%3A+ONLINE" alt="Hardhik Bhatia — Systems, AI Agents & Mobile Builder" width="600" />
 </p>
 
-<p align="center"><code>PLAYER 1</code> — CSE student in Bengaluru building agentic systems, FastAPI backends, and mobile apps.</p>
+```text
+┌─[ HARDHIK // ROSSONERIAN ]───────────────[ ONLINE ]──┐
+│ // SYS.SPEC :: SIGNAL-LIME TERMINAL                  │
+├──────────────────────────────────────────────────────┤
+│ NAME ......... Hardhik Bhatia (Rossonerian)          │
+│ ROLE ......... Systems, AI Agents & Mobile Builder   │
+│ FOCUS ........ Agentic Loops · Backends · Tooling    │
+│ STACK ........ C · Python · FastAPI · Flutter · Expo │
+│ BASE ......... Bengaluru, IN (UTC+05:30)             │
+└──────────────────────────────────────────────────────┘
+```
 
 ---
 
-### Stage Select — Featured Builds
+### // FEATURED_BUILDS
 
 | Project | Hook | Stack |
 | :--- | :--- | :--- |
@@ -22,46 +27,45 @@
 
 ---
 
-### Loadout — Tech Stack
+### // LOADOUT
 
-<div align="center">
-
-**Systems & Backend**  
-![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=FACC15)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=FACC15)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=FACC15)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=FACC15)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FACC15)
-
-**AI & Agents**  
-![Anthropic](https://img.shields.io/badge/Anthropic-0D1117?style=flat-square&logo=anthropic&logoColor=FACC15)
-![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=langchain&logoColor=FACC15)
-![Model Routing](https://img.shields.io/badge/Model%20Routing-0D1117?style=flat-square&logo=openrouter&logoColor=FACC15)
-![Agents](https://img.shields.io/badge/Agents-0D1117?style=flat-square&logo=probot&logoColor=FACC15)
-
-**Mobile & Tooling**  
-![React Native](https://img.shields.io/badge/React%20Native-0D1117?style=flat-square&logo=react&logoColor=FACC15)
-![Expo](https://img.shields.io/badge/Expo-0D1117?style=flat-square&logo=expo&logoColor=FACC15)
-![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=FACC15)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=FACC15)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=FACC15)
-
-</div>
+<p align="center">
+  <strong>// STACK :: SYSTEMS &amp; BACKEND</strong><br />
+  <img src="https://img.shields.io/badge/C-060606?style=flat-square&logo=c&logoColor=c5ff4a" alt="C" />
+  <img src="https://img.shields.io/badge/Python-060606?style=flat-square&logo=python&logoColor=c5ff4a" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-060606?style=flat-square&logo=fastapi&logoColor=c5ff4a" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-060606?style=flat-square&logo=docker&logoColor=c5ff4a" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-060606?style=flat-square&logo=linux&logoColor=c5ff4a" alt="Linux" /><br /><br />
+  <strong>// STACK :: AI &amp; AGENTS</strong><br />
+  <img src="https://img.shields.io/badge/Anthropic-060606?style=flat-square&logo=anthropic&logoColor=c5ff4a" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/LangChain-060606?style=flat-square&logo=langchain&logoColor=c5ff4a" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Model%20Routing-060606?style=flat-square&logo=openrouter&logoColor=c5ff4a" alt="Model Routing" />
+  <img src="https://img.shields.io/badge/MCP-060606?style=flat-square&logo=modelcontextprotocol&logoColor=c5ff4a" alt="MCP" /><br /><br />
+  <strong>// STACK :: MOBILE &amp; TOOLING</strong><br />
+  <img src="https://img.shields.io/badge/React%20Native-060606?style=flat-square&logo=react&logoColor=c5ff4a" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-060606?style=flat-square&logo=expo&logoColor=c5ff4a" alt="Expo" />
+  <img src="https://img.shields.io/badge/Flutter-060606?style=flat-square&logo=flutter&logoColor=c5ff4a" alt="Flutter" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-060606?style=flat-square&logo=githubactions&logoColor=c5ff4a" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-060606?style=flat-square&logo=vercel&logoColor=c5ff4a" alt="Vercel" />
+</p>
 
 ---
 
-### High Scores — Contribution Grid
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rossonerian/Rossonerian/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rossonerian/Rossonerian/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Rossonerian/Rossonerian/output/pacman-contribution-graph-dark.svg" width="100%" />
-</picture>
+### // CONTRIBUTION_SNAKE
 
 <p align="center">
-  <a href="https://github.com/Rossonerian"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FACC15" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=FACC15" alt="LinkedIn" /></a> <!-- TODO: replace LinkedIn/Email placeholder -->
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=FACC15" alt="Email" /></a> <!-- TODO: replace LinkedIn/Email placeholder -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rossonerian/Rossonerian/output/snake-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rossonerian/Rossonerian/output/snake-contribution-graph.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Rossonerian/Rossonerian/output/snake-contribution-graph-dark.svg" width="100%" />
+  </picture>
 </p>
 
-<p align="center"><sub>GAME OVER? ▸ PRESS START TO COLLABORATE</sub></p>
+<p align="center">
+  <strong>// COMMS</strong><br />
+  <a href="https://github.com/Rossonerian"><img src="https://img.shields.io/badge/GitHub-060606?style=flat-square&logo=github&logoColor=c5ff4a" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-060606?style=flat-square&logo=linkedin&logoColor=c5ff4a" alt="LinkedIn" /></a> <!-- TODO: replace LinkedIn/Email placeholder -->
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-060606?style=flat-square&logo=gmail&logoColor=c5ff4a" alt="Email" /></a> <!-- TODO: replace LinkedIn/Email placeholder -->
+</p>
+
+<p align="center"><sub>EOF // PRESS ENTER TO COLLABORATE</sub></p>
