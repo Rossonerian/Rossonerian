@@ -161,24 +161,34 @@
       }
     },
     {
-      "instanceId": "widget_rossonerian_terminal",
-      "widgetId": "godprofile-terminal",
-      "name": "Godprofile-terminal Widget",
+      "instanceId": "widget_rossonerian_bento",
+      "widgetId": "controlplane-bento",
+      "name": "Controlplane-bento Widget",
       "position": {
         "x": 24,
         "y": 502
       },
       "size": {
         "width": 752,
-        "height": 489
+        "height": 208
+      },
+      "config": {
+        "layoutType": "closed-loop",
+        "customTitle": "ROSSONERIAN // REPOS",
+        "selectedRepos": [
+          "office_mode",
+          "GlassMail",
+          "Pearl",
+          "AADHA_PS"
+        ],
+        "repoSortBy": "updated",
+        "maxRepos": 4,
+        "accentColor": "#c5ff4a",
+        "secondaryColor": "#8b949e"
       },
       "locked": false,
       "visible": true,
-      "zIndex": 4,
-      "config": {
-        "accentColor": "#c5ff4a",
-        "secondaryColor": "#8b949e"
-      }
+      "zIndex": 4
     },
     {
       "instanceId": "widget_rossonerian_marquee",
@@ -186,7 +196,7 @@
       "name": "Godprofile-marquee Widget",
       "position": {
         "x": 24,
-        "y": 1007
+        "y": 726
       },
       "size": {
         "width": 752,
@@ -220,7 +230,7 @@
       "name": "Asciiprofile-heatmap Widget",
       "position": {
         "x": 24,
-        "y": 1080
+        "y": 799
       },
       "size": {
         "width": 752,
@@ -250,7 +260,7 @@
       "name": "Footer Widget",
       "position": {
         "x": 24,
-        "y": 1344
+        "y": 1063
       },
       "size": {
         "width": 752,
@@ -269,9 +279,9 @@
   ],
   "metadata": {
     "createdAt": "2026-11-27T00:00:00.000Z",
-    "updatedAt": "2026-11-27T17:30:00.000Z",
+    "updatedAt": "2026-11-27T17:46:00.000Z",
     "schemaVersion": 1,
     "generatedBy": "manual",
-    "revision": "2"
+    "revision": "3"
   }
 }
