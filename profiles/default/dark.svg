@@ -1,5 +1,5 @@
 
-<svg width="800" height="368" viewBox="0 0 800 368" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="1396" viewBox="0 0 800 1396" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,16 +29,16 @@
     }
   </style>
 
-  <rect class="" width="800" height="368" fill="#0d1117" rx="0" />
+  <rect class="" width="800" height="1396" fill="#0d1117" rx="0" />
 
   
-    <g transform="translate(48, 40)" id="widget-widget_rossonerian_portrait">
+    <g transform="translate(24, 24)" id="widget-widget_rossonerian_portrait">
 
       
       
       
       
-      <svg xmlns="http://www.w3.org/2000/svg" width="288" height="312" viewBox="0 0 370 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <svg xmlns="http://www.w3.org/2000/svg" width="296" height="320" viewBox="0 0 370 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <defs><linearGradient id="portrait-bg-widget_rossonerian_portrait" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
 <rect width="370" height="400" rx="12" fill="url(#portrait-bg-widget_rossonerian_portrait)"/>
 <rect x="0.5" y="0.5" width="369" height="399" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
@@ -46,7 +46,7 @@
 <circle cx="20" cy="15" r="5" fill="#ff5f56"/>
 <circle cx="36" cy="15" r="5" fill="#ffbd2e"/>
 <circle cx="52" cy="15" r="5" fill="#27c93f"/>
-<text x="185" y="19" fill="#7d8590" font-size="12" text-anchor="middle">Rossonerian@github: ~$ ./portrait.sh</text>
+<text x="185" y="19" fill="#7d8590" font-size="12" text-anchor="middle">Rossonerian@gh: ~$ ./id.sh</text>
 <clipPath id="r-widget_rossonerian_portrait-0"><rect x="20" y="37.0" height="6.4" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.000s" dur="0.11s" fill="freeze"/></rect></clipPath>
 <g clip-path="url(#r-widget_rossonerian_portrait-0)"><text xml:space="preserve" x="20" y="41.7" fill="#c5ff4a" font-size="5.5" textLength="330.0" lengthAdjust="spacing">                                                                                                    </text></g>
 <rect y="38.0" width="4.0" height="4.4" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.000s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.000s"/><set attributeName="opacity" to="0" begin="0.110s"/></rect>
@@ -205,13 +205,13 @@
     </g>
   
 
-    <g transform="translate(344, 40)" id="widget-widget_rossonerian_info">
+    <g transform="translate(336, 24)" id="widget-widget_rossonerian_info">
 
       
       
       
       
-      <svg xmlns="http://www.w3.org/2000/svg" width="432" height="312" viewBox="0 0 490 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <svg xmlns="http://www.w3.org/2000/svg" width="440" height="320" viewBox="0 0 490 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <defs><linearGradient id="infocard-bg-widget_rossonerian_info" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
 <rect width="490" height="400" rx="12" fill="url(#infocard-bg-widget_rossonerian_info)"/>
 <rect x="0.5" y="0.5" width="489" height="399" rx="12" fill="none" stroke="#30363d"/>
@@ -233,6 +233,823 @@
 <g opacity="0" transform="translate(0,5)"><circle cx="23" cy="320.0" r="2.5" fill="#3fb950"/><text x="34" y="324.0" fill="#c9d1d9" font-size="12.5">Building Karmi, Parakh &amp; Mente (agentic + mobile)</text><animate attributeName="opacity" from="0" to="1" begin="0.87s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.87s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
 <g opacity="0" transform="translate(0,5)"><circle cx="23" cy="344.0" r="2.5" fill="#3fb950"/><text x="34" y="348.0" fill="#c9d1d9" font-size="12.5">Shipping office_mode in Rust for AI coding agents</text><animate attributeName="opacity" from="0" to="1" begin="0.93s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.93s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
 </svg>
+  
+    </g>
+  
+
+    <g transform="translate(24, 360)" id="widget-widget_rossonerian_transmission">
+
+      
+      
+      
+      
+      
+    <svg xmlns="http://www.w3.org/2000/svg" id="widget_rossonerian_transmission" width="752" height="126" viewBox="0 0 752 126" preserveAspectRatio="xMidYMid meet" font-family="'Departure Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+      
+    <defs>
+      <pattern id="scan-widget_rossonerian_transmission" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="2" fill="#000"/>
+      </pattern>
+      <radialGradient id="vig-widget_rossonerian_transmission" cx="50%" cy="50%" r="62%">
+        <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#000" stop-opacity=".6"/>
+      </radialGradient>
+      <radialGradient id="amb1-widget_rossonerian_transmission" cx="24%" cy="12%" r="46%">
+        <stop offset="0%" stop-color="#c5ff4a" stop-opacity=".06"/>
+        <stop offset="100%" stop-color="#c5ff4a" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="amb2-widget_rossonerian_transmission" cx="80%" cy="92%" r="52%">
+        <stop offset="0%" stop-color="#8b949e" stop-opacity=".11"/>
+        <stop offset="100%" stop-color="#8b949e" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="nmfade-widget_rossonerian_transmission" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#000" stop-opacity=".9"/>
+      </linearGradient>
+      <filter id="glow-widget_rossonerian_transmission" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="1.6" result="b"/>
+        <feMerge>
+          <feMergeNode in="b"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <filter id="avtint-widget_rossonerian_transmission">
+        <feColorMatrix type="matrix" values="
+          0.33 0.33 0.33 0 0
+          0.33 0.33 0.33 0 0
+          0.33 0.33 0.33 0 0
+          0    0    0    1 0
+        " result="gray"/>
+        <feComponentTransfer in="gray" result="contrast">
+          <feFuncR type="linear" slope="1.2" intercept="-0.08"/>
+          <feFuncG type="linear" slope="1.2" intercept="-0.08"/>
+          <feFuncB type="linear" slope="1.2" intercept="-0.08"/>
+        </feComponentTransfer>
+        <feColorMatrix in="contrast" type="matrix" values="
+          0.773 0 0 0 0
+          0 1.000 0 0 0
+          0 0 0.290 0 0
+          0 0 0 1 0
+        "/>
+      </filter>
+    </defs>
+  
+      <style>
+        
+    #widget_rossonerian_transmission text, #widget_rossonerian_transmission tspan { font-family: 'Departure Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+    #widget_rossonerian_transmission .led { animation: blink-widget_rossonerian_transmission 1.1s steps(1,end) infinite; }
+    @keyframes blink-widget_rossonerian_transmission { 0%,55%{opacity:1} 56%,100%{opacity:.12} }
+  
+        
+      </style>
+      
+      <rect width="752" height="126" fill="#050308"/>
+      <rect width="752" height="126" fill="url(#amb1-widget_rossonerian_transmission)"/>
+      <rect width="752" height="126" fill="url(#amb2-widget_rossonerian_transmission)"/>
+    
+      <rect x="1" y="1" width="750" height="124" fill="#000000" stroke="rgba(197,255,74,0.3)"/><rect x="1" y="1" width="750" height="26" fill="rgba(197,255,74,0.05)"/><line x1="1" y1="27" x2="751" y2="27" stroke="rgba(197,255,74,0.18)"/><rect x="16" y="10" width="8" height="8" fill="#c5ff4a" class="led" filter="url(#glow-widget_rossonerian_transmission)"/><text x="30" y="17.5" font-size="9.5" letter-spacing="1.6" fill="#c5ff4a">FLAGSHIP_BUILDS</text><text x="738" y="17.5" font-size="9.5" letter-spacing="1.6" text-anchor="end" fill="#8a8a8a">REF://QUOTES.LOG</text><g stroke="rgba(197,255,74,0.6)" stroke-width="1" fill="none"><path d="M6 18 v-12 M6 6 h12"/><path d="M746 18 v-12 M746 6 h-12"/><path d="M6 108 v12 M6 120 h12"/><path d="M746 108 v12 M746 120 h-12"/></g><rect x="2" y="28" width="748" height="96" fill="url(#scan-widget_rossonerian_transmission)" opacity="0.18"/><text x="22" y="48" font-size="10.5" letter-spacing="1.4" fill="#c5ff4a">SYSTEMS · AGENTS · EVALS · MOBILE</text><rect x="22" y="57" width="2" height="40" fill="#c5ff4a"/><text x="34" y="70" font-size="14" fill="#e6fbfb">“Karmi (Ruud-en-Blauw) · Parakh (LLM Eval) · Mente (SIH Caregiver App) ·</text><text x="34" y="92" font-size="14" fill="#e6fbfb">office_mode (Rust Pixel Agent Office)”</text>
+    </svg>
+  
+  
+    </g>
+  
+
+    <g transform="translate(24, 502)" id="widget-widget_rossonerian_terminal">
+
+      
+      
+      
+      
+      
+    <svg xmlns="http://www.w3.org/2000/svg" width="752" height="489" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          @keyframes reveal { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: translateY(0); } }
+          @keyframes blink { 50% { opacity: 0; } }
+          .ln-widget_rossonerian_terminal { animation: reveal .3s ease-out forwards; opacity: 0; }
+          .cur-widget_rossonerian_terminal { animation: blink 1.1s steps(1) infinite; }
+        </style>
+      </defs>
+
+      <rect width="800" height="520" fill="#0B0F0C"/>
+      <rect x="14" y="14" width="772" height="492" rx="10" fill="#101511" stroke="#2A342B" stroke-width="1.2"/>
+
+      <!-- Chrome Bar -->
+      <path d="M14 48V24 a10 10 0 0 1 10-10 h752 a10 10 0 0 1 10 10 v24 Z" fill="#1A211B"/>
+      <path d="M14 48 h772" stroke="#2A342B" stroke-width="1"/>
+
+      <!-- Control Circles -->
+      <circle cx="38" cy="31" r="5.5" fill="#FF5F57"/>
+      <circle cx="57" cy="31" r="5.5" fill="#FEBC2E"/>
+      <circle cx="76" cy="31" r="5.5" fill="#28C840"/>
+
+      <text x="400" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing=".5" fill="#8CA08E">Rossonerian@github: ~/projects</text>
+
+      <!-- Terminal Body -->
+      <g>
+        
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 0ms">
+        <text x="46" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#c5ff4a" font-weight="700">$ </tspan><tspan fill="#D7E4D9">whoami</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 45ms">
+        <text x="46" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#D7E4D9" font-weight="700">Hardhik bhatia</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 90ms">
+        <text x="46" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#c5ff4a" font-weight="700">$ </tspan><tspan fill="#D7E4D9">tree projects/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 135ms">
+        <text x="46" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#8b949e" font-weight="700">projects/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 180ms">
+        <text x="46" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">Rossonerian/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 225ms">
+        <text x="46" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Code</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 270ms">
+        <text x="46" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">office_mode/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 315ms">
+        <text x="46" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Rust</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 360ms">
+        <text x="46" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">DICE/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 405ms">
+        <text x="46" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">TypeScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 450ms">
+        <text x="46" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">AADHA_PS/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 495ms">
+        <text x="46" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">TypeScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 540ms">
+        <text x="46" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">Pearl/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 585ms">
+        <text x="46" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Swift</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 630ms">
+        <text x="46" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">BET_Catcher/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 675ms">
+        <text x="46" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">TypeScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 720ms">
+        <text x="46" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">hydropulse/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 765ms">
+        <text x="46" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">JavaScript</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 810ms">
+        <text x="46" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">GlassMail/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 855ms">
+        <text x="46" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">Dart</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 900ms">
+        <text x="46" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">├── </tspan><tspan fill="#8b949e" font-weight="700">MATRAI/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 945ms">
+        <text x="46" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">│   └── </tspan><tspan fill="#c5ff4a" font-weight="700">HTML</tspan><tspan fill="#8CA08E"> · ★ 0</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 990ms">
+        <text x="46" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">└── </tspan><tspan fill="#8b949e" font-weight="700">Calcify/</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 1035ms">
+        <text x="46" y="486" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#59695B">    └── </tspan><tspan fill="#c5ff4a" font-weight="700">C</tspan><tspan fill="#8CA08E"> · ★ 1</tspan></text>
+      </g>
+    
+
+      <g class="ln-widget_rossonerian_terminal" style="animation-delay: 1080ms">
+        <text x="46" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5"><tspan fill="#8CA08E">10 directories, 10 projects</tspan></text>
+      </g>
+    
+        
+    <g class="cur-widget_rossonerian_terminal">
+      <text x="46" y="522" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c5ff4a" font-weight="700">$</text>
+      <rect x="61" y="512" width="7" height="13" fill="#c5ff4a"/>
+    </g>
+  
+      </g>
+    </svg>
+  
+  
+    </g>
+  
+
+    <g transform="translate(24, 1007)" id="widget-widget_rossonerian_marquee">
+
+      
+      
+      
+      
+      
+    <svg xmlns="http://www.w3.org/2000/svg" width="752" height="57" viewBox="0 0 800 60" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="mqBg-widget_rossonerian_marquee" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#0b0f14"/>
+          <stop offset="100%" stop-color="#151c25"/>
+        </linearGradient>
+        <clipPath id="mqClip-widget_rossonerian_marquee">
+          <rect width="800" height="60" rx="10"/>
+        </clipPath>
+        <style>
+          @keyframes mqScroll-widget_rossonerian_marquee {
+            0% { transform: translateX(0px); }
+            100% { transform: translateX(-1037px); }
+          }
+          .mq-track-widget_rossonerian_marquee {
+            animation: mqScroll-widget_rossonerian_marquee 30s linear infinite;
+            will-change: transform;
+          }
+        </style>
+      </defs>
+      <rect width="800" height="60" rx="10" fill="url(#mqBg-widget_rossonerian_marquee)"/>
+      <rect width="800" height="60" rx="10" fill="none" stroke="#2b303a" stroke-width="1" opacity="0.5"/>
+      <g clip-path="url(#mqClip-widget_rossonerian_marquee)">
+        <g class="mq-track-widget_rossonerian_marquee">
+          <rect x="0" y="16" width="35" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="17" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">C</text>
+<rect x="45" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="80" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Python</text>
+<rect x="125" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="163" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">FastAPI</text>
+<rect x="212" y="16" width="112" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="268" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">React Native</text>
+<rect x="334" y="16" width="56" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="362" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Expo</text>
+<rect x="400" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="438" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Flutter</text>
+<rect x="487" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="522" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="567" y="16" width="63" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="598" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Linux</text>
+<rect x="640" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="685" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Anthropic</text>
+<rect x="741" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="786" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">LangChain</text>
+<rect x="842" y="16" width="49" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="866" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">MCP</text>
+<rect x="901" y="16" width="126" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="964" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">GitHub Actions</text>
+<rect x="1037" y="16" width="35" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1054" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">C</text>
+<rect x="1082" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1117" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Python</text>
+<rect x="1162" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1200" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">FastAPI</text>
+<rect x="1249" y="16" width="112" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1305" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">React Native</text>
+<rect x="1371" y="16" width="56" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1399" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Expo</text>
+<rect x="1437" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1475" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Flutter</text>
+<rect x="1524" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1559" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="1604" y="16" width="63" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1635" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Linux</text>
+<rect x="1677" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1722" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Anthropic</text>
+<rect x="1778" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1823" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">LangChain</text>
+<rect x="1879" y="16" width="49" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1903" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">MCP</text>
+<rect x="1938" y="16" width="126" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2001" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">GitHub Actions</text>
+          <rect x="1037" y="16" width="35" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1054" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">C</text>
+<rect x="1082" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1117" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Python</text>
+<rect x="1162" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1200" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">FastAPI</text>
+<rect x="1249" y="16" width="112" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1305" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">React Native</text>
+<rect x="1371" y="16" width="56" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1399" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Expo</text>
+<rect x="1437" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1475" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Flutter</text>
+<rect x="1524" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1559" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="1604" y="16" width="63" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1635" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Linux</text>
+<rect x="1677" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1722" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Anthropic</text>
+<rect x="1778" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1823" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">LangChain</text>
+<rect x="1879" y="16" width="49" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="1903" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">MCP</text>
+<rect x="1938" y="16" width="126" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2001" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">GitHub Actions</text>
+<rect x="2074" y="16" width="35" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2091" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">C</text>
+<rect x="2119" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2154" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Python</text>
+<rect x="2199" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2237" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">FastAPI</text>
+<rect x="2286" y="16" width="112" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2342" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">React Native</text>
+<rect x="2408" y="16" width="56" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2436" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Expo</text>
+<rect x="2474" y="16" width="77" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2512" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Flutter</text>
+<rect x="2561" y="16" width="70" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2596" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="2641" y="16" width="63" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2672" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Linux</text>
+<rect x="2714" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2759" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">Anthropic</text>
+<rect x="2815" y="16" width="91" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2860" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">LangChain</text>
+<rect x="2916" y="16" width="49" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="2940" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">MCP</text>
+<rect x="2975" y="16" width="126" height="28" rx="14" fill="rgba(197,255,74,0.15)" stroke="rgba(197,255,74,0.45)" stroke-width="1"/>
+<text x="3038" y="35" font-family="Consolas, monospace" font-size="12" fill="#e6edf3" text-anchor="middle" dominant-baseline="auto" font-weight="500">GitHub Actions</text>
+        </g>
+      </g>
+    </svg>
+  
+  
+    </g>
+  
+
+    <g transform="translate(24, 1080)" id="widget-widget_rossonerian_heatmap">
+
+      
+      
+      
+      
+      <svg xmlns="http://www.w3.org/2000/svg" width="752" height="248" viewBox="0 0 752 248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<style>@keyframes cell-widget_rossonerian_heatmap {  0%   { opacity: 0; transform: translateY(-6px); }  100% { opacity: 1; transform: translateY(0); }}.c-widget_rossonerian_heatmap { opacity: 0; animation: cell-widget_rossonerian_heatmap 0.42s cubic-bezier(.2,.8,.2,1) both; }</style>
+<defs><linearGradient id="heatmap-bg-widget_rossonerian_heatmap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1420"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect width="752" height="248" rx="12" fill="url(#heatmap-bg-widget_rossonerian_heatmap)"/>
+<rect x="0.5" y="0.5" width="751" height="247" rx="12" fill="none" stroke="#30363d" stroke-width="1" stroke-opacity="0.55"/>
+<line x1="0" y1="30" x2="752" y2="30" stroke="#30363d" stroke-opacity="0.35"/>
+<circle cx="22" cy="15" r="5" fill="#ff5f56"/>
+<circle cx="38" cy="15" r="5" fill="#ffbd2e"/>
+<circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="376" y="19" fill="#7d8590" font-size="12" text-anchor="middle">Rossonerian@github: ~/contributions --graph</text>
+<text x="77.68181818181819" y="44" fill="#7d8590" font-size="10">Dec</text>
+<text x="129.04545454545456" y="44" fill="#7d8590" font-size="10">Jan</text>
+<text x="180.4090909090909" y="44" fill="#7d8590" font-size="10">Feb</text>
+<text x="231.77272727272728" y="44" fill="#7d8590" font-size="10">Mar</text>
+<text x="295.97727272727275" y="44" fill="#7d8590" font-size="10">Apr</text>
+<text x="347.3409090909091" y="44" fill="#7d8590" font-size="10">May</text>
+<text x="411.54545454545456" y="44" fill="#7d8590" font-size="10">Jun</text>
+<text x="462.90909090909093" y="44" fill="#7d8590" font-size="10">Jul</text>
+<text x="514.2727272727273" y="44" fill="#7d8590" font-size="10">Aug</text>
+<text x="578.4772727272727" y="44" fill="#7d8590" font-size="10">Sep</text>
+<text x="629.8409090909091" y="44" fill="#7d8590" font-size="10">Oct</text>
+<text x="681.2045454545455" y="44" fill="#7d8590" font-size="10">Nov</text>
+<text x="22" y="70.9" fill="#7d8590" font-size="9">Mon</text>
+<text x="22" y="96.5" fill="#7d8590" font-size="9">Wed</text>
+<text x="22" y="122.2" fill="#7d8590" font-size="9">Fri</text>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.000s" x="52" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.045s" x="52" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.090s" x="52" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.135s" x="52" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.180s" x="52" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.225s" x="52" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.270s" x="52" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.018s" x="64.8409090909091" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-11-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.063s" x="64.8409090909091" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.108s" x="64.8409090909091" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.153s" x="64.8409090909091" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.198s" x="64.8409090909091" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.243s" x="64.8409090909091" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.288s" x="64.8409090909091" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.036s" x="77.68181818181819" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.081s" x="77.68181818181819" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.126s" x="77.68181818181819" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.171s" x="77.68181818181819" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.216s" x="77.68181818181819" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.261s" x="77.68181818181819" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.306s" x="77.68181818181819" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.054s" x="90.52272727272728" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.099s" x="90.52272727272728" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.144s" x="90.52272727272728" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.189s" x="90.52272727272728" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.234s" x="90.52272727272728" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.279s" x="90.52272727272728" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.324s" x="90.52272727272728" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.072s" x="103.36363636363637" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.117s" x="103.36363636363637" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.162s" x="103.36363636363637" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.207s" x="103.36363636363637" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.252s" x="103.36363636363637" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.297s" x="103.36363636363637" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.342s" x="103.36363636363637" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.090s" x="116.20454545454545" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.135s" x="116.20454545454545" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.180s" x="116.20454545454545" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.225s" x="116.20454545454545" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2025-12-31: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.270s" x="116.20454545454545" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.315s" x="116.20454545454545" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.360s" x="116.20454545454545" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.108s" x="129.04545454545456" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.153s" x="129.04545454545456" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.198s" x="129.04545454545456" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.243s" x="129.04545454545456" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.288s" x="129.04545454545456" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.333s" x="129.04545454545456" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.378s" x="129.04545454545456" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.126s" x="141.88636363636363" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.171s" x="141.88636363636363" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.216s" x="141.88636363636363" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.261s" x="141.88636363636363" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.306s" x="141.88636363636363" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.351s" x="141.88636363636363" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.396s" x="141.88636363636363" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.144s" x="154.72727272727275" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.189s" x="154.72727272727275" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.234s" x="154.72727272727275" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.279s" x="154.72727272727275" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.324s" x="154.72727272727275" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.369s" x="154.72727272727275" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.414s" x="154.72727272727275" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.162s" x="167.5681818181818" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.207s" x="167.5681818181818" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.252s" x="167.5681818181818" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.297s" x="167.5681818181818" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.342s" x="167.5681818181818" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.387s" x="167.5681818181818" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.432s" x="167.5681818181818" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-01-31: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.180s" x="180.4090909090909" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.225s" x="180.4090909090909" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.270s" x="180.4090909090909" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.315s" x="180.4090909090909" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.360s" x="180.4090909090909" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.405s" x="180.4090909090909" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.450s" x="180.4090909090909" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.198s" x="193.25" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.243s" x="193.25" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.288s" x="193.25" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.333s" x="193.25" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.378s" x="193.25" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.423s" x="193.25" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.468s" x="193.25" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.216s" x="206.0909090909091" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.261s" x="206.0909090909091" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.306s" x="206.0909090909091" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.351s" x="206.0909090909091" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.396s" x="206.0909090909091" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.441s" x="206.0909090909091" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.486s" x="206.0909090909091" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.234s" x="218.9318181818182" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.279s" x="218.9318181818182" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.324s" x="218.9318181818182" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.369s" x="218.9318181818182" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.414s" x="218.9318181818182" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.459s" x="218.9318181818182" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.504s" x="218.9318181818182" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-02-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.252s" x="231.77272727272728" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.297s" x="231.77272727272728" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.342s" x="231.77272727272728" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.387s" x="231.77272727272728" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.432s" x="231.77272727272728" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.477s" x="231.77272727272728" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.522s" x="231.77272727272728" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.270s" x="244.61363636363637" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.315s" x="244.61363636363637" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.360s" x="244.61363636363637" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.405s" x="244.61363636363637" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.450s" x="244.61363636363637" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.495s" x="244.61363636363637" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.540s" x="244.61363636363637" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.288s" x="257.4545454545455" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.333s" x="257.4545454545455" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.378s" x="257.4545454545455" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.423s" x="257.4545454545455" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.468s" x="257.4545454545455" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.513s" x="257.4545454545455" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.558s" x="257.4545454545455" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.306s" x="270.29545454545456" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.351s" x="270.29545454545456" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.396s" x="270.29545454545456" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.441s" x="270.29545454545456" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.486s" x="270.29545454545456" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.531s" x="270.29545454545456" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.576s" x="270.29545454545456" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.324s" x="283.1363636363636" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.369s" x="283.1363636363636" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.414s" x="283.1363636363636" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-03-31: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.459s" x="283.1363636363636" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.504s" x="283.1363636363636" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.549s" x="283.1363636363636" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.594s" x="283.1363636363636" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.342s" x="295.97727272727275" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.387s" x="295.97727272727275" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.432s" x="295.97727272727275" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.477s" x="295.97727272727275" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.522s" x="295.97727272727275" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.567s" x="295.97727272727275" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.612s" x="295.97727272727275" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.360s" x="308.8181818181818" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.405s" x="308.8181818181818" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.450s" x="308.8181818181818" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.495s" x="308.8181818181818" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.540s" x="308.8181818181818" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.585s" x="308.8181818181818" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.630s" x="308.8181818181818" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.378s" x="321.65909090909093" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.423s" x="321.65909090909093" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.468s" x="321.65909090909093" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.513s" x="321.65909090909093" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.558s" x="321.65909090909093" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.603s" x="321.65909090909093" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.648s" x="321.65909090909093" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.396s" x="334.5" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.441s" x="334.5" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.486s" x="334.5" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.531s" x="334.5" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.576s" x="334.5" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-04-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.621s" x="334.5" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.666s" x="334.5" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-05-02: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.414s" x="347.3409090909091" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.459s" x="347.3409090909091" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.504s" x="347.3409090909091" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.549s" x="347.3409090909091" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.594s" x="347.3409090909091" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.639s" x="347.3409090909091" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.684s" x="347.3409090909091" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.432s" x="360.1818181818182" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-05-10: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.477s" x="360.1818181818182" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.522s" x="360.1818181818182" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.567s" x="360.1818181818182" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-05-13: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.612s" x="360.1818181818182" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.657s" x="360.1818181818182" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.702s" x="360.1818181818182" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.450s" x="373.0227272727273" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.495s" x="373.0227272727273" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.540s" x="373.0227272727273" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.585s" x="373.0227272727273" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.630s" x="373.0227272727273" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.675s" x="373.0227272727273" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.720s" x="373.0227272727273" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-05-23: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.468s" x="385.8636363636364" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.513s" x="385.8636363636364" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-05-25: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.558s" x="385.8636363636364" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.603s" x="385.8636363636364" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.648s" x="385.8636363636364" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.693s" x="385.8636363636364" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.738s" x="385.8636363636364" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.486s" x="398.7045454545455" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-05-31: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.531s" x="398.7045454545455" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.576s" x="398.7045454545455" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.621s" x="398.7045454545455" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.666s" x="398.7045454545455" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.711s" x="398.7045454545455" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.756s" x="398.7045454545455" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.504s" x="411.54545454545456" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.549s" x="411.54545454545456" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.594s" x="411.54545454545456" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.639s" x="411.54545454545456" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.684s" x="411.54545454545456" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.729s" x="411.54545454545456" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-06-12: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.774s" x="411.54545454545456" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.522s" x="424.3863636363637" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.567s" x="424.3863636363637" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.612s" x="424.3863636363637" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.657s" x="424.3863636363637" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.702s" x="424.3863636363637" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.747s" x="424.3863636363637" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.792s" x="424.3863636363637" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.540s" x="437.22727272727275" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.585s" x="437.22727272727275" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.630s" x="437.22727272727275" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.675s" x="437.22727272727275" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.720s" x="437.22727272727275" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.765s" x="437.22727272727275" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.810s" x="437.22727272727275" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.558s" x="450.06818181818187" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.603s" x="450.06818181818187" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.648s" x="450.06818181818187" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-06-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.693s" x="450.06818181818187" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.738s" x="450.06818181818187" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.783s" x="450.06818181818187" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.828s" x="450.06818181818187" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.576s" x="462.90909090909093" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-05: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.621s" x="462.90909090909093" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.666s" x="462.90909090909093" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.711s" x="462.90909090909093" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.756s" x="462.90909090909093" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.801s" x="462.90909090909093" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.846s" x="462.90909090909093" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.594s" x="475.75" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-12: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.639s" x="475.75" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-07-13: 12 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.684s" x="475.75" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.729s" x="475.75" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.774s" x="475.75" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.819s" x="475.75" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-17: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.864s" x="475.75" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-18: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.612s" x="488.5909090909091" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.657s" x="488.5909090909091" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.702s" x="488.5909090909091" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.747s" x="488.5909090909091" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-22: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.792s" x="488.5909090909091" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-23: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.837s" x="488.5909090909091" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.882s" x="488.5909090909091" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-25: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.630s" x="501.4318181818182" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-07-26: 7 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.675s" x="501.4318181818182" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-07-27: 5 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.720s" x="501.4318181818182" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.765s" x="501.4318181818182" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.810s" x="501.4318181818182" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.855s" x="501.4318181818182" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-07-31: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.900s" x="501.4318181818182" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.648s" x="514.2727272727273" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-02: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.693s" x="514.2727272727273" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-03: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.738s" x="514.2727272727273" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-04: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.783s" x="514.2727272727273" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-08-05: 10 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.828s" x="514.2727272727273" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-06: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.873s" x="514.2727272727273" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-07: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.918s" x="514.2727272727273" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-08: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.666s" x="527.1136363636364" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-09: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.711s" x="527.1136363636364" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-10: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.756s" x="527.1136363636364" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-11: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.801s" x="527.1136363636364" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.846s" x="527.1136363636364" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-13: 5 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.891s" x="527.1136363636364" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.936s" x="527.1136363636364" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.684s" x="539.9545454545455" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.729s" x="539.9545454545455" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.774s" x="539.9545454545455" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-18: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.819s" x="539.9545454545455" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-19: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.864s" x="539.9545454545455" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.909s" x="539.9545454545455" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-21: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.954s" x="539.9545454545455" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.702s" x="552.7954545454545" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-08-23: 12 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.747s" x="552.7954545454545" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-08-24: 15 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.792s" x="552.7954545454545" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-08-25: 12 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.837s" x="552.7954545454545" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.882s" x="552.7954545454545" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-08-27: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.927s" x="552.7954545454545" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-28: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.972s" x="552.7954545454545" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.720s" x="565.6363636363636" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.765s" x="565.6363636363636" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-08-31: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.810s" x="565.6363636363636" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.855s" x="565.6363636363636" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-02: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.900s" x="565.6363636363636" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-09-03: 23 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.945s" x="565.6363636363636" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-04: 5 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.990s" x="565.6363636363636" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#96db2e"><title>2026-09-05: 36 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.738s" x="578.4772727272727" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-09-06: 6 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.783s" x="578.4772727272727" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.828s" x="578.4772727272727" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-09-08: 12 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.873s" x="578.4772727272727" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-09: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.918s" x="578.4772727272727" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-09-10: 7 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.963s" x="578.4772727272727" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-09-11: 16 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.008s" x="578.4772727272727" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-12: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.756s" x="591.3181818181819" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-13: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.801s" x="591.3181818181819" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.846s" x="591.3181818181819" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-09-15: 7 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.891s" x="591.3181818181819" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.936s" x="591.3181818181819" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-17: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.981s" x="591.3181818181819" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-09-18: 8 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.026s" x="591.3181818181819" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-19: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.774s" x="604.159090909091" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.819s" x="604.159090909091" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-09-21: 27 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.864s" x="604.159090909091" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.909s" x="604.159090909091" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-23: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.954s" x="604.159090909091" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-09-24: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.999s" x="604.159090909091" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-09-25: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.044s" x="604.159090909091" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-09-26: 17 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.792s" x="617" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-09-27: 78 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.837s" x="617" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-09-28: 62 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.882s" x="617" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#96db2e"><title>2026-09-29: 44 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.927s" x="617" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-09-30: 14 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.972s" x="617" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-01: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.017s" x="617" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-02: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.062s" x="617" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-03: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.810s" x="629.8409090909091" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-04: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.855s" x="629.8409090909091" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-10-05: 16 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.900s" x="629.8409090909091" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-06: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.945s" x="629.8409090909091" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.990s" x="629.8409090909091" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-10-08: 14 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.035s" x="629.8409090909091" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-09: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.080s" x="629.8409090909091" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.828s" x="642.6818181818182" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-11: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.873s" x="642.6818181818182" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-12: 4 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.918s" x="642.6818181818182" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-13: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.963s" x="642.6818181818182" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-14: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.008s" x="642.6818181818182" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-15: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.053s" x="642.6818181818182" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-16: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.098s" x="642.6818181818182" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-17: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.846s" x="655.5227272727274" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-18: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.891s" x="655.5227272727274" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-19: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.936s" x="655.5227272727274" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-20: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.981s" x="655.5227272727274" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-21: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.026s" x="655.5227272727274" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.071s" x="655.5227272727274" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-10-23: 8 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.116s" x="655.5227272727274" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-10-24: 26 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.864s" x="668.3636363636364" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-25: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.909s" x="668.3636363636364" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-26: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.954s" x="668.3636363636364" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-27: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.999s" x="668.3636363636364" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-28: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.044s" x="668.3636363636364" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-10-29: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.089s" x="668.3636363636364" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-10-30: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.134s" x="668.3636363636364" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-10-31: 76 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.882s" x="681.2045454545455" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-11-01: 53 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.927s" x="681.2045454545455" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-11-02: 70 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.972s" x="681.2045454545455" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-11-03: 60 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.017s" x="681.2045454545455" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-04: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.062s" x="681.2045454545455" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#96db2e"><title>2026-11-05: 45 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.107s" x="681.2045454545455" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-11-06: 66 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.152s" x="681.2045454545455" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-07: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.900s" x="694.0454545454546" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-11-08: 17 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.945s" x="694.0454545454546" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-09: 9 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.990s" x="694.0454545454546" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-10: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.035s" x="694.0454545454546" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-11: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.080s" x="694.0454545454546" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-12: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.125s" x="694.0454545454546" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-13: 1 contribution</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.170s" x="694.0454545454546" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#96db2e"><title>2026-11-14: 40 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.918s" x="706.8863636363636" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-15: 8 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.963s" x="706.8863636363636" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-11-16: 16 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.008s" x="706.8863636363636" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-17: 8 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.053s" x="706.8863636363636" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#96db2e"><title>2026-11-18: 34 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.098s" x="706.8863636363636" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-19: 9 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.143s" x="706.8863636363636" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-11-20: 23 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.188s" x="706.8863636363636" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-11-21: 89 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.936s" x="719.7272727272727" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-22: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.981s" x="719.7272727272727" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-23: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.026s" x="719.7272727272727" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-11-24: 18 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.071s" x="719.7272727272727" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-25: 6 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.116s" x="719.7272727272727" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-26: 3 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.161s" x="719.7272727272727" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-27: 14 contributions</title></rect>
+<text x="615.5227272727273" y="154.1" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
+<rect x="621.5227272727273" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#161b22"/>
+<rect x="634.3636363636364" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#1e2e0a"/>
+<rect x="647.2045454545455" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#3b5c10"/>
+<rect x="660.0454545454546" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#659e19"/>
+<rect x="672.8863636363637" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#96db2e"/>
+<rect x="685.7272727272729" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#c5ff4a"/>
+<text x="730" y="154.1" fill="#7d8590" font-size="10" text-anchor="end">More</text>
+<line x1="0" y1="170.1590909090909" x2="752" y2="170.1590909090909" stroke="#30363d" stroke-opacity="0.25"/>
+<text x="22" y="194.1590909090909" font-size="13" fill="#39d353"><tspan font-weight="700">1,253</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="730" y="194.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">Nov 23, 2025 &#8594; Nov 27, 2026</text>
+<text x="22" y="218.1590909090909" font-size="13" fill="#7d8590">current streak <tspan fill="#c5ff4a" font-weight="700">4 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#c5ff4a" font-weight="700">9 days</tspan></text>
+<text x="730" y="218.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">89</tspan> on Nov 21, 2026</text>
+</svg>
+  
+    </g>
+  
+
+    <g transform="translate(24, 1344)" id="widget-widget_rossonerian_footer">
+
+      
+      
+      
+      
+      
+    <rect x="0" y="0" width="752" height="36" fill="#00000000" />
+    <text x="24" y="22" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ GENERATED BY GITASCII ]</text>
+    <text x="728" y="22" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c5ff4a">gitascii.com/Rossonerian</text>
+  
   
     </g>
   
