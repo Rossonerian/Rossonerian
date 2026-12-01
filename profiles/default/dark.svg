@@ -950,11 +950,12 @@
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.963s" x="706.8863636363636" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-23: 0 contributions</title></rect>
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.008s" x="706.8863636363636" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#659e19"><title>2026-11-24: 18 contributions</title></rect>
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.053s" x="706.8863636363636" y="88.52272727272728" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-25: 12 contributions</title></rect>
-<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.098s" x="706.8863636363636" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-26: 5 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.098s" x="706.8863636363636" y="101.36363636363637" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-11-26: 7 contributions</title></rect>
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.143s" x="706.8863636363636" y="114.20454545454545" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#96db2e"><title>2026-11-27: 40 contributions</title></rect>
 <rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.188s" x="706.8863636363636" y="127.04545454545455" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-28: 0 contributions</title></rect>
-<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.936s" x="719.7272727272727" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-29: 0 contributions</title></rect>
-<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.981s" x="719.7272727272727" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#161b22"><title>2026-11-30: 0 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.936s" x="719.7272727272727" y="50" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#1e2e0a"><title>2026-11-29: 2 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:0.981s" x="719.7272727272727" y="62.84090909090909" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#c5ff4a"><title>2026-11-30: 107 contributions</title></rect>
+<rect class="c-widget_rossonerian_heatmap" style="animation-delay:1.026s" x="719.7272727272727" y="75.68181818181819" width="10.272727272727273" height="10.272727272727273" rx="2.5" fill="#3b5c10"><title>2026-12-01: 6 contributions</title></rect>
 <text x="615.5227272727273" y="154.1" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="621.5227272727273" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#161b22"/>
 <rect x="634.3636363636364" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#1e2e0a"/>
@@ -964,10 +965,10 @@
 <rect x="685.7272727272729" y="145.88636363636363" width="10.272727272727273" height="10.272727272727273" rx="2.2" fill="#c5ff4a"/>
 <text x="730" y="154.1" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="170.1590909090909" x2="752" y2="170.1590909090909" stroke="#30363d" stroke-opacity="0.25"/>
-<text x="22" y="194.1590909090909" font-size="13" fill="#39d353"><tspan font-weight="700">1,287</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
-<text x="730" y="194.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">Nov 30, 2025 &#8594; Nov 30, 2026</text>
-<text x="22" y="218.1590909090909" font-size="13" fill="#7d8590">current streak <tspan fill="#c5ff4a" font-weight="700">4 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#c5ff4a" font-weight="700">9 days</tspan></text>
-<text x="730" y="218.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">89</tspan> on Nov 21, 2026</text>
+<text x="22" y="194.1590909090909" font-size="13" fill="#39d353"><tspan font-weight="700">1,404</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="730" y="194.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">Nov 30, 2025 &#8594; Dec 1, 2026</text>
+<text x="22" y="218.1590909090909" font-size="13" fill="#7d8590">current streak <tspan fill="#c5ff4a" font-weight="700">3 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#c5ff4a" font-weight="700">9 days</tspan></text>
+<text x="730" y="218.1590909090909" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">107</tspan> on Nov 30, 2026</text>
 </svg>
   
     </g>
