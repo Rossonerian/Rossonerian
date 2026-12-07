@@ -5,7 +5,7 @@
 <h1>Hardhik Bhatia</h1>
 <p><strong>Backend &amp; Systems Engineer</strong></p>
 <p><strong>● Building useful software and sharing the work in public</strong></p>
-<p><a href="https://github.com/Rossonerian">GitHub</a></p>
+<p><a href="https://github.com/Rossonerian">GitHub</a> · <a href="https://my-portfolio-navy-nu-27.vercel.app">Portfolio</a></p>
 </td>
 <td valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/106077117?u=09e2b33db19837820a887bf93213832017e4ef05&amp;v=4" width="180" alt="Hardhik Bhatia GitHub avatar" />
@@ -34,6 +34,17 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=rossonerian&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106077117%3Fu%3D09e2b33db19837820a887bf93213832017e4ef05%26v%3D4&amp;v=recruiter-stats-1&amp;mode=light" />
   <img src="https://www.gitskins.com/api/section/stats?username=rossonerian&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106077117%3Fu%3D09e2b33db19837820a887bf93213832017e4ef05%26v%3D4&amp;v=recruiter-stats-1&amp;mode=dark" alt="Hardhik Bhatia GitHub proof metrics" />
 </picture></a>
+</p>
+
+<h2>Portfolio</h2>
+
+<p align="center">
+<a href="https://my-portfolio-navy-nu-27.vercel.app"><img src="./assets/portfolio-preview.png" alt="Hardhik Bhatia portfolio sneak peek" /></a>
+</p>
+
+<p align="center">
+Building AI-native web and mobile products, multi-agent developer workflows, and fast full-stack systems.<br />
+<a href="https://my-portfolio-navy-nu-27.vercel.app">View live portfolio →</a> &nbsp;·&nbsp; <a href="https://github.com/Rossonerian/my-portfolio">Source →</a>
 </p>
 
 <h2>Technical toolkit</h2>
@@ -69,6 +80,6 @@
 <hr />
 
 <h3>Let’s talk about the next build</h3>
-<p>Open to thoughtful teams, ambitious products, and useful engineering work · <a href="https://github.com/Rossonerian">GitHub →</a></p>
+<p>Open to thoughtful teams, ambitious products, and useful engineering work · <a href="https://github.com/Rossonerian">GitHub →</a> · <a href="https://my-portfolio-navy-nu-27.vercel.app">Portfolio →</a></p>
 
 <p align="center"><sub>Hardhik Bhatia · Recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rossonerian">GitSkins</a></sub></p>
