@@ -39,13 +39,52 @@
 <h2>Portfolio</h2>
 
 <p align="center">
-<a href="https://my-portfolio-navy-nu-27.vercel.app"><img src="./assets/portfolio-preview.png" alt="Hardhik Bhatia portfolio sneak peek" /></a>
+<a href="https://my-portfolio-navy-nu-27.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-preview-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-preview.png" />
+  <img src="./assets/portfolio-preview-dark.png" alt="Hardhik Bhatia portfolio sneak peek" />
+</picture></a>
 </p>
 
 <p align="center">
 Building AI-native web and mobile products, multi-agent developer workflows, and fast full-stack systems.<br />
-<a href="https://my-portfolio-navy-nu-27.vercel.app">View live portfolio →</a> &nbsp;·&nbsp; <a href="https://github.com/Rossonerian/my-portfolio">Source →</a>
+<a href="https://my-portfolio-navy-nu-27.vercel.app">Live Portfolio</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects">Projects (14)</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/highlights">Highlights</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/blogs">Notes</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/uses">Uses</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/contact">Contact</a> ·
+<a href="https://github.com/Rossonerian/my-portfolio">Source</a>
 </p>
+
+<details>
+<summary><strong>Explore portfolio sections &amp; featured builds</strong> (click to expand)</summary>
+
+<p align="center">
+<a href="https://my-portfolio-navy-nu-27.vercel.app/#work"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-work-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-work-light.png" />
+  <img src="./assets/portfolio-work-dark.png" alt="Hardhik Bhatia portfolio Work &amp; Builds section preview" />
+</picture></a>
+</p>
+
+<p align="center">
+<strong>Sections:</strong>
+<a href="https://my-portfolio-navy-nu-27.vercel.app/#work">Work &amp; Builds</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/#stack">Tech Stack</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/#experience">Background &amp; Notes</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/#metrics">Engineering Snapshot</a>
+<br />
+<strong>Featured builds:</strong>
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects/karmi">Karmi</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects/rosso-stack">ROSSO Stack</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects/agent-office">agent-office</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects/pearl">Pearl</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects/paisaproof">PaisaProof</a> ·
+<a href="https://my-portfolio-navy-nu-27.vercel.app/projects/lclock">Lclock</a>
+</p>
+
+</details>
 
 <h2>Technical toolkit</h2>
 
